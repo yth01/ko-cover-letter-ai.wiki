@@ -14,7 +14,7 @@
 
 | Name | Description | Type |
 | ------ | ------ | ------ |
-| generated_title | 생성된 좋은점 | List |  
+| generated_good_advice | 생성된 좋은점 | List |  
 
 #### Success
 
