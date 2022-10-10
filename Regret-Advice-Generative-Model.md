@@ -14,7 +14,7 @@
 
 | Name | Description | Type |
 | ------ | ------ | ------ |
-| generated_title | 생성된 아쉬운점 | List |  
+| generated_regret_advice | 생성된 아쉬운점 | List |  
 
 #### Success
 
